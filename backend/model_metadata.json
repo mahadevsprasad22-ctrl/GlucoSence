@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "selected_model": "svm",
+  "trained_at": "2026-07-15T18:29:38.797643+00:00",
+  "dataset_rows": 768,
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "scikit_learn_version": "1.6.1",
+  "metrics": {
+    "accuracy": 0.7273,
+    "precision": 0.5909,
+    "recall": 0.7222,
+    "f1": 0.65
+  }
+}

@@ -1,0 +1,493 @@
+/* ===============================
+   Google Font
+==================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#222;
+    transition:.4s;
+}
+
+/* ===============================
+   Navbar
+==================================*/
+
+.navbar{
+    background:linear-gradient(90deg,#2563eb,#1e40af);
+}
+
+.navbar-brand{
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* ===============================
+   Hero
+==================================*/
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding-top:80px;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:700;
+    line-height:1.2;
+}
+
+.hero p{
+    color:#555;
+    font-size:1.1rem;
+}
+
+.hero img{
+    border-radius:25px;
+    transition:.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.03);
+}
+
+/* ===============================
+   Buttons
+==================================*/
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1e40af;
+}
+
+.btn-secondary{
+    margin-left:10px;
+}
+
+/* ===============================
+   Feature Cards
+==================================*/
+
+.feature-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-top:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.feature-card i{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+/* ===============================
+ Prediction Section
+==================================*/
+
+.prediction-section{
+
+    padding:80px 0;
+
+}
+
+.prediction-card{
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+
+}
+
+/* ===============================
+ Form
+==================================*/
+
+.form-control{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid #d9d9d9;
+
+}
+
+.form-control:focus{
+
+    box-shadow:0 0 12px rgba(37,99,235,.25);
+
+    border-color:#2563eb;
+
+}
+
+/* ===============================
+ Result Card
+==================================*/
+
+#resultCard{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress{
+
+    height:25px;
+
+    border-radius:20px;
+
+}
+
+.progress-bar{
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ===============================
+ About
+==================================*/
+
+#about{
+
+    background:white;
+
+}
+
+#about p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    color:#555;
+
+}
+
+/* ===============================
+ Footer
+==================================*/
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    padding:50px 0;
+
+}
+
+footer a{
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:#3b82f6;
+
+}
+
+/* ===============================
+ Glass Effect
+==================================*/
+
+.glass{
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.25);
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+/* ===============================
+ UI Enhancements
+==================================*/
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark .feature-card,
+body.dark .prediction-card,
+body.dark #resultCard,
+body.dark #about {
+    background: #111827;
+    color: #f8fafc;
+}
+
+body.dark .hero p,
+body.dark #about p,
+body.dark .hero h1 {
+    color: #e2e8f0;
+}
+
+body.dark .form-control {
+    background: #1f2937;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+#resultCard {
+    transition: all 0.3s ease;
+}
+
+#resultCard.border-danger {
+    border: 2px solid #dc3545;
+}
+
+.btn-loading {
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.toast-container {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1100;
+}
+
+.toast {
+    min-width: 240px;
+}
+
+/* ===============================
+ Animations
+==================================*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero{
+
+    animation:fadeIn 1s ease;
+
+}
+
+.feature-card{
+
+    animation:fadeIn 1.2s ease;
+
+}
+
+.prediction-card{
+
+    animation:fadeIn 1.3s ease;
+
+}
+
+/* ===============================
+ Dark Mode
+==================================*/
+
+.dark-mode{
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+.dark-mode .feature-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+.dark-mode .prediction-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+.dark-mode .form-control{
+
+    background:#334155;
+
+    color:white;
+
+    border:none;
+
+}
+
+.dark-mode #about{
+
+    background:#111827;
+
+}
+
+.dark-mode footer{
+
+    background:#020617;
+
+}
+
+/* ===============================
+ Hover Effects
+==================================*/
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ===============================
+ Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.hero{
+
+text-align:center;
+
+padding-top:120px;
+
+}
+
+.hero h1{
+
+font-size:2.3rem;
+
+}
+
+.hero img{
+
+margin-top:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:2rem;
+
+}
+
+.feature-card{
+
+margin-bottom:25px;
+
+}
+
+.btn{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+
+padding-top:100px;
+
+}
+
+.hero h1{
+
+font-size:1.8rem;
+
+}
+
+.navbar-brand{
+
+font-size:1.1rem;
+
+}
+
+}
