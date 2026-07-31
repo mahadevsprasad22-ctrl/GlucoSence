@@ -1,0 +1,18 @@
+{
+  "name": "GlucoSense",
+  "short_name": "GlucoSense",
+  "description": "Private diabetes risk screening for mobile and desktop",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f8f8",
+  "theme_color": "#087e8b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

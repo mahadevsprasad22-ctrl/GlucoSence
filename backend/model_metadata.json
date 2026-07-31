@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "selected_model": "svm",
-  "trained_at": "2026-07-15T18:29:38.797643+00:00",
+  "trained_at": "2026-07-17T09:46:11.247074+00:00",
   "dataset_rows": 768,
   "features": [
     "Pregnancies",

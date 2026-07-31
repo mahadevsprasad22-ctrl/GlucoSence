@@ -1,4 +1,4 @@
-window.DIABETES_API_URL = window.DIABETES_API_URL || "http://localhost:5000";
+window.DIABETES_API_URL = window.DIABETES_API_URL || `${location.protocol}//${location.hostname}:5000`;
 
 window.Prediction = (() => {
   const apiFields = {
